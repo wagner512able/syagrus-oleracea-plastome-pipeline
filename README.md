@@ -2,7 +2,7 @@
 
 Scripts used in the assembly, comparative genomics, and nucleotide substitution
 rate (Ka/Ks) analysis of the chloroplast genome (plastome) of *Syagrus oleracea*,
-in comparison with *S. coronata*, *S. romanzoffiana*, and *Lytocaryum weddellianum*.
+in comparison with *S. coronata*, *S. romanzoffiana*, and *S. weddelliana*.
 
 Author: Wagner N. Ribeiro
 
