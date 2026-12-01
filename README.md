@@ -12,6 +12,7 @@ Author: Wagner N. Ribeiro
 01_quality_control_assembly/       Read QC, trimming, and cpDNA assembly (GetOrganelle)
 02_nucleotide_substitution_rate_analysis/   Ka/Ks pipeline across 79 plastid protein-coding genes (PAML codeml)
 03_phylogenetic_analysis/          Alignment, trimming, and ML phylogeny (IQ-TREE3)
+04_dispersed_repeats_analysis/     Dispersed (direct and palindromic) repeat detection (Vmatch)
 ```
 
 ### 01_quality_control_assembly
@@ -45,6 +46,13 @@ its inputs/outputs in detail.
 |---|---|
 | `phylogenetic_analysis.sh` | MAFFT alignment, trimAl filtering, concatenation (catfasta2phyml), partition definition (65 plastid PCGs), and maximum-likelihood tree inference with IQ-TREE3 (1000 ultrafast bootstraps). |
 
+### 04_dispersed_repeats_analysis
+
+| File | Description |
+|---|---|
+| `01_vmatch_dispersed_repeats.sh` | Dispersed repeat detection in the four plastomes with Vmatch v2.3.1: suffix-array indexing (`mkvtree -dna -pl 7 -allout`) followed by `vmatch -d -p -l 30 -h 3` (direct and palindromic repeats, minimum length 30 bp, up to 3 mismatches). |
+
+Usage: `bash 04_dispersed_repeats_analysis/01_vmatch_dispersed_repeats.sh <dir_with_fastas> <output_dir>`
 ## Dependencies
 
 **External tools** (installed separately, e.g. via conda/bioconda):
@@ -56,6 +64,7 @@ its inputs/outputs in detail.
 - catfasta2phyml.pl
 - IQ-TREE3
 - PAML (`codeml`)
+- Vmatch (v2.3.1)
 
 **Python** — see `requirements.txt`.
 
