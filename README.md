@@ -70,5 +70,5 @@ Usage: `bash 04_dispersed_repeats_analysis/01_vmatch_dispersed_repeats.sh <dir_w
 
 ## Citation
 
-If you use these scripts, please cite the associated manuscript (citation to be
-added upon publication).
+If you use these scripts, please cite the associated manuscript:
+Wagner Nunes Ribeiro. (2026). wagner512able/syagrus-oleracea-plastome-pipeline: Syagrus-oleracea-plastome-pipeline (Version 1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24751684
